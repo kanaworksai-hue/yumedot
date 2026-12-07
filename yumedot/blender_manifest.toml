@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "yumedot"
+version = "1.0.0"
+name = "YumeDot"
+tagline = "Pastel crystal, LED dots and twinkling stars for 3D and video"
+maintainer = "Tokyo AI Visuals LLC"
+type = "add-on"
+website = "https://github.com/kanaworksai-hue/yumedot"
+
+tags = ["Render", "Material", "Compositing"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Tokyo AI Visuals LLC"]
+
+[permissions]
+files = "Open the video you choose and write the rendered video"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "*.zip", ".DS_Store"]
